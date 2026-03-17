@@ -6,4 +6,4 @@
 
 # Methodology
 
-put another link here
+[Method of the Logy](https://github.com/xbbatingkay-hub/camia-BatingkayOlympia/wiki/Method-of-the-Logy)
