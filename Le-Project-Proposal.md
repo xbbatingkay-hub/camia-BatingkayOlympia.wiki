@@ -27,7 +27,8 @@ user's G.
 - A menu used to upgrade and fix generators, accessed via
 the "Generator Status" button.
 
-## Pictures of drafts of them planned features
+
+## Pictures of drafts of the planned features
 <img width="572" height="368" alt="image" src="https://github.com/user-attachments/assets/5a2815ee-557c-4a42-8eda-b05eaac3349a" />
 
  --- 
