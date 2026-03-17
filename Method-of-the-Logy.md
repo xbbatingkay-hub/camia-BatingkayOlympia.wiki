@@ -43,9 +43,9 @@ and I have already too much on my hands
 ## Testing Methods
 - Used both white box and black box testing
  - White box testing
-  - played my game for a total of 100 hours while developing
+   - played my game for a total of 100 hours while developing
  - Black box testing
-  - made people who didnt know the inner workings of the game play my game because the game isnt made for me but for other people
+   - made people who didnt know the inner workings of the game play my game because the game isnt made for me but for other people
 
 (methodology written by Bastijn)
 
