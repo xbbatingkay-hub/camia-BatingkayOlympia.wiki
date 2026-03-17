@@ -106,7 +106,6 @@ oh yes i am so optimistic yes yes
 
 ---
 
-
 <img width="1605" height="897" alt="Screenshot 2026-03-17 084610" src="https://github.com/user-attachments/assets/0f5ce7f7-2f22-465b-b4ef-279b84bcae1c" />
 
 ---
