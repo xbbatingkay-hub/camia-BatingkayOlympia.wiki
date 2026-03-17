@@ -2,7 +2,7 @@
 
 # Original Project Proposal
 
-put a link here
+[put a link here](https://github.com/xbbatingkay-hub/camia-BatingkayOlympia/wiki/Le-Project-Proposal)
 
 # Methodology
 
