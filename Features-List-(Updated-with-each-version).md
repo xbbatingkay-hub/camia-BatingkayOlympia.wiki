@@ -1,0 +1,32 @@
+# List of Features as of v1.4 of Monoclickers
+
+- Generators
+  - Generator types:
+    - Standard generators (0.1g/s)
+    - Massive generators (1.0 g/s)
+    - Industrial generators (10.0 g/s)
+    - Random generators (0.0 - 100.0 g/s)
+    - Steam generators (250.0 g/s) (easily breaks)
+    - Nuclear generators (500.0 g/s)
+    - Quantum generators (2,000.0 g/s)
+    - Plasma generators (2,500.0 g/s)
+    - Fusion generators (10,000 g/s)
+    - Void generators (10,000 g/s)
+    - Chronos generators (50,000 g/s)
+- Fixing minigames
+  - Every generator has a unique fix minigame, or a variation of another minigame.
+  - Really fun
+- Upgrades
+  - Upgrade prices require levels to be bought, and the price increases after every buy.
+- Electricity
+  - Electricity randomly shuts off, requiring you to play a memory game to restore it.
+  - You can tell if its off if your Increase G button and Shop button dont work.
+- Stock Market
+  - A random trend is defined every 30 seconds, requiring the player to be attentive to the trends of the stocks.
+  - It's also really fun, maybe my favorite part of the game.
+- The Music Player
+  - A music player that automatically loops.
+  - You put music in through the folder button in the player window.
+  - Can only be unlocked through a Rotating Upgrade
+- Rotating Upgrades
+  - A set of randomly-chosen upgrades that reshuffles every 1 minute and 30 seconds.
