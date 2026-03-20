@@ -1,4 +1,4 @@
-# List of Features as of v1.4 of MONOCLICKER
+# List of Features as of v1.0 (release) of MONOCLICKER
 
 - Generators
   - Generator types:
@@ -30,3 +30,5 @@
   - Can only be unlocked through a Rotating Upgrade
 - Rotating Upgrades
   - A set of randomly-chosen upgrades that reshuffles every 1 minute and 30 seconds.
+- The Auto-fixer
+  - Fixes a generator in a generator type selected by the player every 5-10 seconds.
