@@ -1,4 +1,4 @@
-# List of Features as of v1.4 of Monoclickers
+# List of Features as of v1.4 of MONOCLICKER
 
 - Generators
   - Generator types:
