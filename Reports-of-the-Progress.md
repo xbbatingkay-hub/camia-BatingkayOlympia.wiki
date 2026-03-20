@@ -12,3 +12,10 @@
 - Reworked the stock market feature so you can now only buy stocks with credits.
   - The G value of the stocks still fluctuates, but you need to spend a minimum of 100G to get a stock.
 - Might change sooner.
+
+## v1.0 (3/20/26) (release) (more bug fixes and a new feature!)
+- Added the AUTO-FIXER. 
+  - unlockable from the Rotating Upgrades.
+  - Fixes generators in a selected generator type every 5-10 seconds.
+- Made the logger look better & put an actual log in the game files every session (does not contain sensitive data)
+  - but I'm being serious, it does not contain any data, just how the game was doing during that session.
