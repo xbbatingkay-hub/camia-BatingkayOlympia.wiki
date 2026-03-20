@@ -34,6 +34,7 @@
 - Take breaks, and try to relax for a bit when you start feeling stressed.
   - A stable mind, is a calm mind.
     - I forgot who made this quote.
+- Don't miss out on new features!
 
 >[!NOTE]
 > A lot of the content here may be subject to revisions and even additions. Heck, I might even have to make sub-pages for this. But if you get overwhelmed reading this guide, then don't read it. It's best to just play without any guide at all.
