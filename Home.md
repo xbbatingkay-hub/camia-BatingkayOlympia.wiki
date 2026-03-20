@@ -1,5 +1,9 @@
 # Welcome to the MONOCLICKER (hosted on camia-BatingkayOlympia) wiki!
 
+# User Guide
+
+[How to be a Pro Economist](https://github.com/xbbatingkay-hub/camia-BatingkayOlympia/wiki/How-to-be-a-Pro-Economist)
+
 # Original Project Proposal
 
 [Project Proposal Hereth](https://github.com/xbbatingkay-hub/camia-BatingkayOlympia/wiki/Le-Project-Proposal)
@@ -15,4 +19,3 @@
 # Features List
 
 [Features List](https://github.com/xbbatingkay-hub/camia-BatingkayOlympia/wiki/Features-List-(Updated-with-each-version))
-
