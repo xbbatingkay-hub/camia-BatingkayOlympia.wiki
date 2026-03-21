@@ -19,3 +19,6 @@
 # Features List
 
 [Features List](https://github.com/xbbatingkay-hub/camia-BatingkayOlympia/wiki/Features-List-(Updated-with-each-version))
+
+# Dev Blog
+[Dev Blog](https://github.com/xbbatingkay-hub/camia-BatingkayOlympia/wiki/Dev-Blog)
