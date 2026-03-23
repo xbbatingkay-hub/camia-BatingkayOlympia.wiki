@@ -8,4 +8,8 @@ I probably should.
 ## 3/23/2026 7:36 PM
 
 So it seems that my code literally can't be normally file-tracked...
+
 I was allowed to put them as releases/pre-releases though so there's that
+
+
+Should I also make the game an .EXE? No? Aw. 
