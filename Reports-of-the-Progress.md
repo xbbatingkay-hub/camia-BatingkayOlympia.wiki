@@ -1,12 +1,23 @@
-# Reports of the Progress (starting from v1.4)
+# Reports of the Progress
 
-# Other progress reports before v1.4 are in the progress reports folder.
+## v1.0
+<img width="604" height="713" alt="image" src="https://github.com/user-attachments/assets/f52f743e-9cd3-4f8e-b6df-bff76e970e5a" />
+
+## v1.1
+<img width="664" height="841" alt="image" src="https://github.com/user-attachments/assets/4f94eea6-d0a8-4640-aebd-976c9e27a935" />
+
+## v1.2
+<img width="674" height="828" alt="image" src="https://github.com/user-attachments/assets/7f09ff23-d363-4d8d-b305-39230d90bee0" />
+
+## v1.3
+<img width="672" height="751" alt="image" src="https://github.com/user-attachments/assets/9dd63e44-3b3f-4ea0-9d9f-cb7e6d80ac92" />
 
 ## v1.4 (3/18/2026)
 - Added the stock market features
   - Uses matplotlib for showing the rate of change, along with more tkinter shenanigans.
   - Due to the randomness of the random module, it follows trends, somewhat mimicking real-life stocks.
 - Further balanced the G output of some generators
+<img width="922" height="824" alt="image" src="https://github.com/user-attachments/assets/325e438e-20dd-4983-b8a2-eb7165d60d82" />
 
 ## v1.4.1 (3/19/2026) (Bug fix)
 - Reworked the stock market feature so you can now only buy stocks with credits.
