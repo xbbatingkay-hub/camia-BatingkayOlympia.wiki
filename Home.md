@@ -12,7 +12,7 @@
 
 [Method of the Logy](https://github.com/xbbatingkay-hub/camia-BatingkayOlympia/wiki/Method-of-the-Logy)
 
-# Progress Reports since v1.4
+# Progress Reports
 
 [Reports of the Progress](https://github.com/xbbatingkay-hub/camia-BatingkayOlympia/wiki/Reports-of-the-Progress)
 
