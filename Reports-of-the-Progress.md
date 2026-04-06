@@ -30,3 +30,11 @@
   - Fixes generators in a selected generator type every 5-10 seconds.
 - Made the logger look better & put an actual log in the game files every session (does not contain sensitive data)
   - but I'm being serious, it does not contain any data, just how the game was doing during that session.
+<img width="922" height="815" alt="image" src="https://github.com/user-attachments/assets/30c3831f-40f6-49f3-8b17-64757bda7b6e" />
+
+## v1.0.1 (4/7/26) (more...bug...fixes... and a new feature!) (final update?)
+- Added PARTICLES IN THE BACKGROUND (just like Cookie Clicker.)
+- Added hover text that appears relative to your cursor position when hovering over a button
+  - adds context on what the button does
+- Fixed many bugs and added a dev console (I am the only one who knows the code...)
+<img width="1021" height="810" alt="image" src="https://github.com/user-attachments/assets/c2d0a82e-3801-433d-a714-a9d346fc9e70" />
