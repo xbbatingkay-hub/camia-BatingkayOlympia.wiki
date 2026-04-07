@@ -13,3 +13,7 @@ I was allowed to put them as releases/pre-releases though so there's that
 
 
 Should I also make the game an .EXE? No? Aw. 
+
+## 4/7/2026
+
+Ok, i suppose I have to make a tutorial document or something
