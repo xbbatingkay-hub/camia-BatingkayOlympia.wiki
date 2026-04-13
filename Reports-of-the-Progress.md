@@ -38,3 +38,10 @@
   - adds context on what the button does
 - Fixed many bugs and added a dev console (I am the only one who knows the code...)
 <img width="1021" height="810" alt="image" src="https://github.com/user-attachments/assets/c2d0a82e-3801-433d-a714-a9d346fc9e70" />
+
+## v1.0.9.1 (4/10/2026) (GUI update.)
+
+- Simplified GUI and made it less of a journey to navigate to key features
+- Made taxes scale evenly with level.
+<img width="643" height="726" alt="image" src="https://github.com/user-attachments/assets/b1a76cf2-8542-417a-a1b7-bf2fa79bb342" />
+
