@@ -45,3 +45,6 @@
 - Made taxes scale evenly with level.
 <img width="643" height="726" alt="image" src="https://github.com/user-attachments/assets/b1a76cf2-8542-417a-a1b7-bf2fa79bb342" />
 
+## r1.0.5
+<img width="924" height="813" alt="image" src="https://github.com/user-attachments/assets/e0e9af6d-3f4b-45c8-ad44-473b3453fe0c" />
+
